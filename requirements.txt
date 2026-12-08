@@ -1,11 +1,22 @@
 astropy==7.2.0
 astropy-iers-data==0.2026.2.9.0.50.33
-mocapy==0.1.dev86+g59a64b732
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+matplotlib==3.11.2
+mocapy @ git+https://github.com/jgagneastro/mocapy.git@59a64b7329f1ec7e737622f6fede380756e3f7e9
 numpy==2.5.4
 packaging==26.0
 pandas==3.0.6
+pillow==13.0.0
 pyerfa==2.0.1.5
+PyMySQL==1.2.4
+pyparsing==3.3.3
 python-dateutil==2.9.0.post0
 PyYAML==6.0.3
 six==1.17.0
+SQLAlchemy==2.1.10
+typing_extensions==4.16.0
 tzdata==2025.3
+uuid==1.30

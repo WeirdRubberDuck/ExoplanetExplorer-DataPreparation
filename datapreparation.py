@@ -59,7 +59,7 @@ NEW_API = 'https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query='
 # The "exoplanets" table includes all confirmed planets and hosts in the
 # archive with parameters derived from a single, published reference
 
-DATA_FOLDER = '../data/'
+DATA_FOLDER = '/data/'
 dataFileName = DATA_FOLDER + 'aggregated_data'
 
 # Create data folder if not exists
@@ -459,7 +459,7 @@ for index, row in df_iac_data.iterrows():
 # print(dict_iac)
 
 # Save as a json file, just in case
-with open("../data/test_iac_csv.json", "w") as outfile:
+with open(DATA_FOLDER + "test_iac_csv.json", "w") as outfile:
     json.dump(dict_iac, outfile)
 
 KEY_DETECTION = 'Detection'
@@ -665,12 +665,6 @@ jsonString = df.to_json(orient='records')
 
 with open(dataFileName + ".json", 'w') as f:
     f.write(jsonString)
-
-with open(dataFileName + ".js", 'w') as f:
-    f.write("let dataString = ")
-    f.write("'" + jsonString + "'")
-    f.write(";\n")
-    f.write("const data = JSON.parse(dataString);")
 
 print("Done!")
 
